@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="article">
+<meta property="og:title" content="KRXO News — Weekly Pulse S47 · Novembre 2026">
+<meta property="og:description" content="OP-18 La Domination de Dieu est sorti, banlist One Piece, Poings Fluides annoncé, PSA à 6,1 M de backlog, Secret Lair Dune confirmé.">
+<meta property="og:image" content="https://raw.githubusercontent.com/danbeyez/tcgworldz-logo/main/logo.png.png">
+<meta property="og:site_name" content="KRXO">
+<meta name="twitter:card" content="summary_large_image">
+<title>KRXO News — Weekly Pulse S47 Novembre 2026 · KRXO</title>
+<link rel="stylesheet" href="../archive-nav.css">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background:#120D16;
+    color:#FFFFFF;
+    font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap { max-width:920px; margin:0 auto; padding:18px 14px 40px; }
+
+  /* Navigation */
+  .nav {
+    display:flex; flex-wrap:wrap; gap:6px;
+    position:sticky; top:0; z-index:50;
+    background:rgba(5,5,8,0.92);
+    backdrop-filter:blur(8px);
+    padding:10px 6px; margin-bottom:18px;
+    border-bottom:1px solid rgba(227,178,60,0.18);
+  }
+  .tab {
+    font-size:12px; font-weight:600; letter-spacing:.3px;
+    padding:7px 11px; border-radius:8px; cursor:pointer;
+    background:transparent; color:rgba(255,255,255,0.45);
+    border:1px solid rgba(255,255,255,0.08);
+    transition:all .18s ease; white-space:nowrap;
+  }
+  .tab:hover { color:#fff; border-color:rgba(227,178,60,0.4); }
+  .tab.active {
+    color:#120D16; font-weight:800;
+    background:var(--accent,#E3B23C);
+    border-color:var(--accent,#E3B23C);
+    box-shadow:0 0 12px var(--glow,rgba(227,178,60,0.5));
+  }
+
+  /* Pages */
+  .page { display:none; }
+  .page.active {
+    display:flex; flex-direction:column;
+    position:relative;
+    background:#1E1638;
+    border:1px solid rgba(227,178,60,0.18);
+    border-radius:16px;
+    padding:40px 30px 30px;
+    overflow:hidden;
+    min-height:620px;
+    box-shadow:0 0 40px rgba(0,0,0,0.5);
+  }
+  .watermark {
+    position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%) rotate(-35deg);
+    font-size:140px; font-weight:900; color:#E8C46A;
+    opacity:0.14; pointer-events:none; white-space:nowrap;
+    z-index:1; letter-spacing:3px;
+    text-shadow:0 0 30px rgba(155,127,224,0.3);
+  }
+  @media (max-width:600px){ .watermark{ font-size:74px; } .page.active{ padding:28px 18px 24px; } }
+  .page-content { position:relative; z-index:2; display:flex; flex-direction:column; flex:1; }
+
+  .program-header { text-align:center; margin-bottom:26px; }
+  .program-title {
+    font-size:48px; font-weight:900; letter-spacing:2px; color:#E3B23C;
+    background:linear-gradient(180deg,#F7DA9E 0%,#E5CB7C 22%,#D8BF62 42%,#CEAB59 58%,#A97A2E 75%,#603000 100%);
+    -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
+    filter:drop-shadow(0 2px 3px rgba(0,0,0,0.55));
+    margin:0; line-height:1;
+  }
+  .program-tagline {
+    font-size:14px; font-weight:500; letter-spacing:1.5px;
+    text-transform:lowercase; color:#A79BC7; margin:6px 0 0;
+  }
+  .page-header { margin-bottom:22px; }
+  .page-meta { font-size:11px; letter-spacing:1.4px; text-transform:uppercase; color:rgba(255,255,255,0.4); margin-bottom:6px; }
+  .page-header h2 { font-size:27px; font-weight:800; line-height:1.2; color:var(--accent,#E3B23C); text-shadow:0 0 12px var(--glow,rgba(227,178,60,0.45)); }
+  .page-header .icon { font-size:22px; margin-right:6px; }
+  .lead { font-size:15.5px; color:#E8ECF6; margin-bottom:18px; }
+  .lead strong { color:#fff; }
+  h3 { font-size:17px; font-weight:700; color:#9B7FE0; margin:22px 0 10px; letter-spacing:.2px; }
+  p { margin-bottom:12px; color:#D4D9E6; font-size:14.5px; }
+  .accent-c { color:#E3B23C; } .accent-v { color:#9B7FE0; }
+  .up { color:#E3B23C; font-weight:700; } .down { color:#FFFFFF; font-weight:700; }
+  .box { background:rgba(255,255,255,0.025); border:1px solid rgba(227,178,60,0.22); border-left:3px solid var(--accent,#E3B23C); border-radius:10px; padding:14px 16px; margin:14px 0; }
+  .box.warn { border-color:rgba(201,138,0,0.4); border-left-color:#C98A00; }
+  .box.calm { border-color:rgba(160,168,192,0.25); border-left-color:#A79BC7; }
+  .box h4 { font-size:13px; text-transform:uppercase; letter-spacing:1px; color:#A79BC7; margin-bottom:8px; }
+  ul.clean { list-style:none; margin:6px 0 14px; }
+  ul.clean li { padding:5px 0 5px 22px; position:relative; font-size:14.5px; color:#D4D9E6; }
+  ul.clean li::before { content:'▸'; position:absolute; left:2px; color:var(--accent,#E3B23C); font-weight:700; }
+  .tag { display:inline-block; font-size:10.5px; font-weight:700; letter-spacing:.5px; padding:2px 8px; border-radius:5px; margin-right:6px; vertical-align:middle; }
+  .tag.conf { background:rgba(227,178,60,0.14); color:#E3B23C; border:1px solid rgba(227,178,60,0.4); }
+  .tag.est  { background:rgba(155,127,224,0.14); color:#E8C46A; border:1px solid rgba(155,127,224,0.4); }
+  .tag.verif{ background:rgba(201,138,0,0.14); color:#C98A00; border:1px solid rgba(201,138,0,0.4); }
+  .tag.rum  { background:rgba(255,255,255,0.14); color:#FFFFFF; border:1px solid rgba(255,255,255,0.4); }
+  .price-table { width:100%; border-collapse:collapse; margin:12px 0 16px; font-size:13px; }
+  .price-table th { text-align:left; padding:9px 10px; background:rgba(227,178,60,0.08); color:#E3B23C; font-weight:700; font-size:11.5px; text-transform:uppercase; letter-spacing:.5px; border-bottom:1px solid rgba(227,178,60,0.3); }
+  .price-table td { padding:9px 10px; border-bottom:1px solid rgba(255,255,255,0.06); color:#D4D9E6; }
+  .price-table tr:hover td { background:rgba(255,255,255,0.02); }
+  .nd { color:rgba(255,255,255,0.35); font-style:italic; }
+  .sources { margin-top:auto; padding-top:16px; border-top:1px solid rgba(255,255,255,0.07); background:rgba(255,255,255,0.03); border-radius:8px; padding:12px 14px; }
+  .sources .src-title { font-size:10px; text-transform:uppercase; letter-spacing:1px; color:rgba(255,255,255,0.3); margin-bottom:8px; }
+  .sources table { width:100%; border-collapse:collapse; font-size:11px; color:rgba(255,255,255,0.45); }
+  .sources td, .sources th { padding:3px 6px; text-align:left; vertical-align:top; }
+  .sources a { color:#E3B23C; text-decoration:none; }
+  .sources a:hover { text-decoration:underline; }
+  .disclaimer { font-size:10px; color:rgba(255,255,255,0.3); margin-top:8px; line-height:1.5; }
+  .page-footer { margin-top:24px; padding-top:14px; border-top:1px solid rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; position:relative; z-index:2; }
+  .logo-block { display:flex; align-items:center; gap:10px; }
+  .logo-circle { width:36px; height:36px; border-radius:50%; object-fit:cover; display:block; box-shadow:0 0 8px rgba(227,178,60,0.5); }
+  .logo-text .brand { font-size:13px; color:#E3B23C; font-weight:700; }
+  .logo-text .sub { font-size:10px; color:#A79BC7; }
+  .page-counter { font-size:11px; color:rgba(255,255,255,0.4); text-align:right; }
+  .copyright { text-align:center; padding:14px 16px 4px; font-size:10px; color:rgba(255,255,255,0.2); font-style:italic; letter-spacing:.3px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ============================ ARCHIVE BANNER ============================ -->
+  <div class="archive-banner">
+    <div class="archive-banner-label">Archives</div>
+    <div class="archive-dropdown">
+      <button class="dropdown-btn" id="archiveBtn" onclick="toggleArchive(event)">
+        <span id="archiveBtnLabel">📅 Choisir une autre semaine…</span>
+        <span class="arrow">▼</span>
+      </button>
+      <div class="dropdown-menu" id="archiveMenu">
+        <div class="dropdown-section" id="weeklySection">
+          <div class="dropdown-section-title">Weekly Pulse — 6 dernières</div>
+          <div id="weeklyList"><div class="dropdown-empty">Chargement…</div></div>
+        </div>
+        <div class="dropdown-section" id="monthlySection">
+          <div class="dropdown-section-title">Monthly Insight</div>
+          <div id="monthlyList"><div class="dropdown-empty">Bientôt disponible</div></div>
+        </div>
+        <div class="dropdown-footer">
+          <a href="../archives.html">📂 Voir toutes les archives →</a>
+        </div>
+      </div>
+    </div>
+    <div class="archive-banner-current">
+      <span class="label">Édition en cours</span>
+      <span class="value" id="currentEditionLabel">S47 · Novembre 2026</span>
+    </div>
+  </div>
+
+  <!-- NAVIGATION (adapter les accents data-accent si besoin) -->
+  <nav class="nav">
+    <button class="tab active" data-accent="#E3B23C" onclick="go(0)">🎯 Fait Marquant</button>
+    <button class="tab" data-accent="#FFFFFF" onclick="go(1)">🔴 Pokémon</button>
+    <button class="tab" data-accent="#C98A00" onclick="go(2)">⚫ Yu-Gi-Oh!</button>
+    <button class="tab" data-accent="#6D4AC7" onclick="go(3)">🔵 One Piece</button>
+    <button class="tab" data-accent="#9B7FE0" onclick="go(4)">🟣 Magic</button>
+    <button class="tab" data-accent="#E3B23C" onclick="go(5)">🏅 Gradation</button>
+    <button class="tab" data-accent="#E3B23C" onclick="go(6)">💡 Innovation</button>
+    <button class="tab" data-accent="#C98A00" onclick="go(7)">⚖️ Droit</button>
+    <button class="tab" data-accent="#9B7FE0" onclick="go(8)">🏛️ Archive</button>
+  </nav>
+
+  <!-- ============ PAGE 1 ============ -->
+  <section class="page active" style="--accent:#E3B23C;--glow:rgba(227,178,60,0.45);">
+    <div class="watermark">KRXO</div>
+    <div class="page-content">
+      <div class="program-header">
+        <h1 class="program-title">KRXO News</h1>
+        <p class="program-tagline">l'actu TCG &amp; son environnement</p>
+      </div>
+      <div class="page-header">
+        <div class="page-meta">Page 1/9 · Semaine S47 · 16 → 22 novembre 2026</div>
+        <h2><span class="icon">🎯</span>Actu de la semaine — Le Fait Marquant</h2>
+      </div>
+      <p class="lead"><span class="tag conf">CONFIRMÉ</span> <strong>OP-18 « La Domination de Dieu » est sorti le même jour en anglais et en français… et les prix de précommande s'effondrent déjà.</strong></p>
+
+      <p>Le 18e booster principal du One Piece Card Game est arrivé le <strong>vendredi 20 novembre</strong> en anglais (4,99 $ le booster), puis le <strong>samedi 21 novembre</strong> au Japon (240 ¥ le booster de 6 cartes). Côté français, les revendeurs l'ont daté au <strong>20 novembre</strong> sous le nom <em>La Domination de Dieu</em>. Bandai ne publie pas de date française officielle : c'est donc une date « revendeurs », mais elle a été tenue.</p>
+
+      <p>Le set compte <strong>127 + 1 types de cartes</strong> autour de deux thèmes : <strong>Water Seven</strong> et les <strong>Chevaliers divins</strong> (Saint Gunko et Saint Shamrock font leur entrée). Il apporte <strong>6 nouveaux Leaders</strong>, dont le <strong>tout premier Leader Franky</strong> (Vert/Violet), et deux cartes signées <strong>Yoshitaka Amano</strong>, l'illustrateur de Final Fantasy : Saint Shamrock et Loki.</p>
+
+      <h3>Le marché, 48 heures après la sortie</h3>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Display anglais :</strong> 188,54 $ sur TCGplayer au 22 novembre, en baisse de 14 % sur 7 jours. Il affichait 399,95 $ fin août en précommande. Le prix « éditeur » (24 × 4,99 $) est de 119,76 $.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Carte la plus chère en anglais :</strong> Nico Robin Manga à 1 278,14 $, devant Saint Gunko Super Leader Alt Art (#060) à 926,61 $.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Au Japon (Cardrush, 21/11) :</strong> la SR Saint Gunko « 4e anniversaire » s'affiche à <strong>598 000 ¥</strong> (environ 3 430 €), la SEC Saint Shamrock Amano dorée à 108 000 ¥ (environ 619 €).</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Premier signal de dégonflement :</strong> l'Alt Art de Franky est tombée de 199,99 $ (14/11) à 44,49 $ (22/11), soit −78 %.</li>
+      </ul>
+
+      <div class="box">
+        <h4>Notre lecture</h4>
+        <p style="margin-bottom:6px">D'après notre analyse, OP-18 confirme une règle qu'on voit depuis plusieurs sets : <strong>les précommandes très au-dessus du prix éditeur se paient cash</strong>. Ceux qui ont payé un display près de 400 $ en été ont aujourd'hui un produit qui en vaut moins de la moitié. La valeur du set se concentre sur une poignée de cartes (Manga Nico Robin, Gunko 4e anniversaire, Amano). Si vous ouvrez pour jouer ou pour le plaisir, attendre la 2e semaine reste en général le bon calcul.</p>
+      </div>
+
+      <div class="box warn">
+        <h4>À retenir pour les joueurs</h4>
+        <ul class="clean">
+          <li><span class="tag conf">CONFIRMÉ</span> Les cartes OP-18 sont légales en tournoi <strong>7 jours après la sortie</strong>, soit à partir du <strong>27 novembre</strong>, le jour même où la nouvelle banlist s'applique (détail en page 4).</li>
+          <li><span class="tag conf">CONFIRMÉ</span> L'événement de sortie du 4e anniversaire se tient en boutique du <strong>20 novembre au 17 décembre</strong> ; chaque boutique choisit son format.</li>
+          <li><span class="tag conf">CONFIRMÉ</span> <strong>Retard de livraison chez Asmodee :</strong> le distributeur a écrit à ses boutiques partenaires, à 19h32, qu'une partie de la marchandise OP-18 arriverait en retard. Sont concernés les displays et double packs, en français comme en anglais (références OP18BOFR, OP18BDPFR, OP18BOEN…). Ce n'est pas une rupture de stock : certaines boutiques ont simplement été prévenues à la dernière minute qu'elles ne recevraient pas tout le jour J.</li>
+        </ul>
+      </div>
+
+      <h3>Agenda &amp; scène française</h3>
+      <p style="font-size:12.5px;color:#A79BC7">Infos vérifiées sur les comptes Instagram des organisateurs.</p>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Royaume du TCG (14-15/11) :</strong> le créateur @laybladetcg s'est fait cambrioler son véhicule pendant le salon (vidéo relayée par @pirate.kingtcg). Le réflexe à retenir : ne laissez rien de visible dans votre voiture les jours de salon.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Samedi 28 novembre — Ludotrotter Metz :</strong> bourse d'échange Pokémon, gratuite.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Dimanche 29 novembre, 20h — Labo Cup #2 (Le Labo TCG) :</strong> tournoi One Piece en ligne, 32 places, inscriptions ouvertes sur lelabo-tcg.com.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Dimanche 6 décembre, 12h30-18h30 — Trading Card Meeting #002 :</strong> achat, revente et échange, 22 vendeurs, 27 bis avenue de Villiers, Paris 17e (métro Monceau / Villiers).</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Samedi 12 décembre, 19h — Trade Night Nantes :</strong> première édition, organisée par un membre de la <strong>Fédération de la Carte</strong> au bar Le Wagon, 22 quai de la Fosse. L'entrée est libre. La soirée vise d'abord les cartes de sport, mais les TCG sont les bienvenus. Une boîte à dons sur place permettra d'offrir des cartes à une association.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Japan Expo 2027 (8-11 juillet, Paris) :</strong> les badges Zen, Zen+Confort et Zen+Max ouvrent le <strong>23 novembre à 20h</strong>, la billetterie générale le <strong>25 novembre à 11h</strong>, en direct sur Twitch. Les prix ne bougent pas cette année.</li>
+      </ul>
+
+      <div class="sources">
+        <div class="src-title">Sources</div>
+        <table><tr><th>#</th><th>Source</th><th>Données utilisées</th><th>Date</th></tr><tr><td>1</td><td><a href="https://lorenzone.fr/blogs/news/one-piece-op18-la-domination-de-dieu-date-sortie-cartes" target="_blank" rel="noopener">LorenZone — OP-18 La Domination de Dieu</a></td><td>Date VF (revendeurs), Leaders, Amano, légalité</td><td>14/11/2026</td></tr><tr><td>2</td><td><a href="https://www.play-in.com/fr/produit/685639/booster-one-piece-tcg-la-domination-de-dieu-op-18-fr" target="_blank" rel="noopener">Play-in — Booster OP-18 FR</a></td><td>Sortie FR au 20/11/2026</td><td>nov. 2026</td></tr><tr><td>3</td><td><a href="https://blog.onemall.jp/2026/10/26/one-piece-card-game-op-18-dominance-of-god-booster-box-japan/" target="_blank" rel="noopener">OneMall Japan — OP-18 Japon</a></td><td>Sortie JP 21/11, 240 ¥, 6 cartes, 127+1 types</td><td>26/10/2026</td></tr><tr><td>4</td><td><a href="https://nerdsnack.com/?p=14098" target="_blank" rel="noopener">NerdSnack — tracker One Piece</a></td><td>Display 188,54 $ (−14 %), Nico Robin Manga, Gunko, Franky</td><td>22/11/2026</td></tr><tr><td>5</td><td><a href="https://www.shonentcg.com/blog/one-piece-tcg-black-friday-box-prices" target="_blank" rel="noopener">Shonen TCG — prix des displays</a></td><td>Display à 399,95 $ en précommande (27/08)</td><td>nov. 2026</td></tr><tr><td>6</td><td><a href="https://tcgsealedalerts.com/blog/op-18-the-dominance-of-god-sealed-product-preview" target="_blank" rel="noopener">TCG Sealed Alerts — produits scellés</a></td><td>24 × 4,99 $ = 119,76 $</td><td>oct. 2026</td></tr><tr><td>7</td><td><a href="https://www.fujicardshop.com/top-10-most-expensive-cards-from-op-18-the-dominance-of-god/" target="_blank" rel="noopener">Fuji Card Shop — top 10 OP-18 JP</a></td><td>Prix Cardrush 21/11</td><td>21/11/2026</td></tr><tr><td>8</td><td><a href="https://nerdsnack.com/?p=10036" target="_blank" rel="noopener">NerdSnack — Leaders OP-18</a></td><td>Leader Franky, légal le 27/11</td><td>25/10/2026</td></tr><tr><td>9</td><td><a href="https://collectorsedge.co.uk/blogs/news/one-piece-card-game-release-dates-uk" target="_blank" rel="noopener">Collectors Edge — calendrier OP</a></td><td>Événement de sortie 20/11 → 17/12</td><td>oct. 2026</td></tr><tr><td>10</td><td><a href="https://parisjetaime.com/evenement/salon-japan-expo-e971" target="_blank" rel="noopener">Paris je t'aime — Japan Expo</a></td><td>Dates 8-11 juillet 2027</td><td>2026</td></tr><tr><td>11</td><td>Instagram @ludotrottermetz</td><td>Bourse d'échange du 28/11</td><td>≈18/11/2026</td></tr><tr><td>12</td><td>Instagram @dr.totochopper.tcg (Le Labo TCG)</td><td>Labo Cup #2, 29/11</td><td>≈17/11/2026</td></tr><tr><td>13</td><td>Instagram @tradingcardmeeting</td><td>TCM #002, 06/12</td><td>≈18/11/2026</td></tr><tr><td>14</td><td>Instagram @pan_cardpal (Fédération de la Carte)</td><td>Trade Night Nantes, 12/12</td><td>≈19/11/2026</td></tr><tr><td>15</td><td>Instagram @japanexpo_fr</td><td>Billetteries 23 et 25/11, dates 2027</td><td>≈16/11/2026</td></tr><tr><td>16</td><td>Instagram @pirate.kingtcg</td><td>Vol au Royaume du TCG</td><td>≈16/11/2026</td></tr><tr><td>17</td><td>Instagram @dorlis.onepiececard (e-mail Asmodee)</td><td>Retard de livraison OP-18</td><td>nov. 2026</td></tr></table>
+        <div class="disclaimer">Prix indicatifs relevés à la date de consultation — ils peuvent fluctuer. Vérifiez sur la plateforme source avant toute décision d'achat ou de vente.<br>Les informations juridiques et fiscales sont données à titre indicatif et ne constituent pas un conseil professionnel.<br>Article produit pour la communauté KRXO — Discord TCG francophone.</div>
+      </div>
+      <div class="page-footer">
+        <div class="logo-block">
+          <img class="logo-circle" src="krxo-logo.png" alt="KRXO">
+          <div class="logo-text"><div class="brand">KRXO</div><div class="sub">Discord TCG francophone</div></div>
+        </div>
+        <div class="page-counter">Page 1/9 · Semaine S47 · Novembre 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE 2 ============ -->
+  <section class="page" style="--accent:#FFFFFF;--glow:rgba(255,255,255,0.4);">
+    <div class="watermark">KRXO</div>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="page-meta">Page 2/9 · Semaine S47 · 16 → 22 novembre 2026</div>
+        <h2><span class="icon">🔴</span>Pokémon</h2>
+      </div>
+      <p class="lead">Semaine d'annonces : l'extension de février a un nom, les extensions sortiront désormais <strong>le samedi</strong>, et le Japon prépare l'après-Méga-Évolution avec un retour à <strong>Or &amp; Argent</strong>.</p>
+
+      <h3>LAIC 2027 : un Brésilien champion à domicile</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> <span class="accent-v">Précision :</span> ce n'est pas le championnat du monde mais les <strong>Internationaux d'Amérique latine (LAIC)</strong>, à São Paulo du 20 au 22 novembre, premier International de la saison 2027. <strong>Vinícius Fernandez</strong> (Brésil) remporte le TCG Masters face à l'Argentin <strong>Damian Fernandez Urroz</strong>, avec un bilan de 15-1-2 et 25 000 $ à la clé. Avec <strong>3 185 joueurs TCG</strong>, c'est le plus gros tournoi du JCC jamais organisé en Amérique latine. Lucas T. gagne en Junior, Oliver M. en Senior.</p>
+
+      <h3>Méga-Évolution — Poings Fluides (Flowing Fists) : le 6 février 2027</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> <strong>Fuite avant l'annonce :</strong> dès le 17 novembre, des photos de cartes anglaises de Poings Fluides circulent, venues de blisters achetés en avance. On y voit notamment Méga-Lucario Z-ex et Méga-Carchacrok Z-ex en Illustration Spéciale Rare, et Tortank en Illustration Rare. L'annonce officielle tombe deux jours plus tard. The Pokémon Company n'a pas commenté la fuite.</p>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> Annoncée le <strong>19 novembre</strong> par The Pokémon Company International, c'est la 7e extension anglaise de l'ère Méga-Évolution. Tête d'affiche : <strong>Méga-Lucario Z-ex</strong>, avec les premières <strong>Méga-Évolutions Z</strong> du JCC (vues dans le DLC Mega Dimension de Légendes Pokémon : Z-A).</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Changement important :</strong> la sortie tombe un <strong>samedi</strong>, une première. L'éditeur annonce que les prochaines extensions sortiront elles aussi le samedi. Avant-premières du 23 au 31 janvier 2027.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> Contenu annoncé : plus de 110 cartes, dont 6 Illustrations Spéciales Rares. ETB à 49,99 $, ETB Pokémon Center à 59,99 $.</li>
+      </ul>
+
+      <h3>Japon : la série Pokémon ex★ démarre en mai 2027</h3>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> Trois extensions sortiront <strong>le même jour, le 21 mai 2027</strong> : <em>Magma Heartbeat</em>, <em>Lightning Impact</em> et <em>Aurora Ripples</em>, menées par <strong>Entei, Raikou et Suicune</strong>. C'est la première fois que trois sets sortent le même jour.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> Les accessoires reprennent l'univers <strong>Or &amp; Argent</strong> (Méganium, Typhlosion, Aligatueur), avec 6 Battle Start Decks le même jour.</li>
+        <li><span class="tag rum">RUMEUR</span> PokéBeach estime que ces sets combinés donneront <strong>une seule extension</strong> en anglais, comme d'habitude. Rien d'officiel pour l'Occident.</li>
+      </ul>
+
+      <h3>France : UPC Mentali et coffret Mewtwo</h3>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> Repoussés depuis le 6 novembre, la <strong>Collection Ultra-Premium Mentali</strong> (229,99 à 269,99 € en précommande) et le <strong>coffret figurine Mewtwo</strong> (38 à 45 €) sont datés au <strong>27 novembre</strong> par les revendeurs. The Pokémon Company indique seulement « novembre ».</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Micromania — nouvelle vente privée « 30e anniversaire » :</strong> cette fois, ce sont le <strong>bundle 6 boosters</strong> et les <strong>mini-tins</strong>. L'accès se fait par tirage au sort, réservé aux clients Premium et Ultimate, avec inscription sur micromania.fr. C'est une deuxième vague, après la vente réservée précédente (1 exemplaire par produit et par client). Le post ne précise ni les prix, ni la date limite d'inscription, ni la date du tirage : consultez le site micromania.fr ou les réseaux sociaux de Micromania pour ces détails.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Fnac</strong> ne les vendra pas en magasin le 27 : vente sur fnac.com le 9 décembre à 10h pour des adhérents Fnac+ tirés au sort, avec inscription avant le 3 décembre.</li>
+        <li><span class="tag verif">À VÉRIFIER</span> Selon la communauté, certaines boutiques auraient reçu le coffret Mewtwo ou l'UPC dès le 20 novembre, d'autres non. </li>
+      </ul>
+
+      <h3>Illustrateurs : plus de dédicaces sur les cartes</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> L'illustratrice <strong>Sumiyoshi Kizuki</strong> annonce qu'à partir du <strong>18 novembre</strong>, « le développeur » lui interdit de signer tout produit Pokémon, cartes comprises, rémunéré ou non. Elle propose d'annuler les commandes en cours.</p>
+      <p><span class="tag verif">À VÉRIFIER</span> Il n'y a pas de communiqué officiel de The Pokémon Company ou de Creatures, et rien ne dit encore que tous les illustrateurs sont concernés. Les raisons évoquées dans la communauté (mouvements de foule, bagarres, vols) ne figurent pas dans son annonce. Ce qui est sûr, c'est que des artistes refusaient déjà de signer hors des événements officiels.</p>
+
+      <h3>eBay : Pokémon en tête des recherches 2026</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> Dans son bilan annuel, eBay classe « Pokémon » <strong>terme le plus recherché</strong> de la catégorie objets de collection en 2026. Dracaufeu reste le Pokémon le plus recherché.</p>
+
+      <h3>Promo Groudon (rattrapage)</h3>
+      <p><span class="tag verif">À VÉRIFIER</span> Depuis le 6 novembre et jusqu'au 31 décembre (dans la limite des stocks), une carte promo Groudon « Pokémon 30 » est offerte pour 29,99 £ ou 29,99 € d'achat de produits JCC chez des enseignes du Royaume-Uni et de la zone euro. La participation des magasins français n'est pas confirmée par nos sources : demandez en caisse.</p>
+
+      <h3>Précision : le champion du monde 2024 privé de Mondiaux</h3>
+      <p><span class="tag verif">À VÉRIFIER</span> C'est une affaire de fin août, pas de cette semaine. Il s'agit de <strong>Luca Ceribelli</strong>, champion du monde 2024 en <strong>jeu vidéo (VGC)</strong>, pas en JCC. Selon son récit, la sécurité lui a retiré son badge aux Mondiaux 2026 après une dispute dans la file du Pokémon Center. Pokémon n'a pas donné d'explication officielle.</p>
+
+      <h3>McDonald's France : toujours pas de date officielle</h3>
+      <p><span class="tag verif">À VÉRIFIER</span> Au 22 novembre, McDonald's France n'a annoncé aucun jour pour le Happy Meal Pokémon (2 cartes parmi 15, dont 7 brillantes, code M26). L'opération BT21 se terminerait le 23 novembre selon plusieurs relais, d'où la date du <strong>24 novembre</strong> qui circule. À confirmer sur place.</p>
+
+      <h3>JCC Pokémon Pocket</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> Le Promo Pack C Vol. 1 (Méga-Mewtwo Y-ex en tête) est en boutique du <strong>18 novembre au 9 décembre</strong>, avec des combats limités Dual Fusion jusqu'au 2 décembre.</p>
+
+      <h3>Prix des cartes notables (TCGplayer, 7 → 16 novembre)</h3>
+      <table class="price-table"><tr><th>Extension / Set</th><th>Carte</th><th>Prix actuel</th><th>Variation</th><th>Fiabilité</th><th>Source</th></tr><tr><td>Règne Delta</td><td>Raikou-ex</td><td>127,74 $</td><td><span class="up">+60 %</span></td><td>Confirmé</td><td>NerdSnack</td></tr><tr><td>Règne Delta</td><td>Aarune (139/103)</td><td>20,57 $</td><td><span class="up">+79 %</span></td><td>Estimé (calcul KRXO)</td><td>NerdSnack</td></tr><tr><td>Règne Delta</td><td>Kecleon (117/103)</td><td>32,68 $</td><td><span class="up">+40 %</span></td><td>Estimé (calcul KRXO)</td><td>NerdSnack</td></tr><tr><td>30th Celebration</td><td>Elite Trainer Box</td><td>115 $</td><td><span class="up">+10 %</span></td><td>Confirmé</td><td>NerdSnack</td></tr><tr><td>Règne Delta</td><td>Prix Cardmarket €</td><td><span class="nd">[N/D]</span></td><td><span class="nd">[N/D]</span></td><td>—</td><td>Aucune fiche à jour trouvée</td></tr></table>
+      <div class="box calm">
+        <h4>Les plus anciens prototypes connus : Nidorino, 1995</h4>
+        <p><span class="tag conf">CONFIRMÉ</span> Des chercheurs de la communauté (dont PFM, connu pour ses travaux sur les points jaunes) ont authentifié des prototypes de cartes Pokémon : une illustration 3D de Nidorino imprimée sur une imprimante de bureau et collée sur des cartes Magic de la 4e édition. Le code d'identification de l'imprimante (les fameux « points jaunes ») date les documents de <strong>septembre 1995</strong>, plus d'un an avant la sortie du JCC. Ce sont les plus anciens éléments de production connus du jeu.</p>
+        <p style="margin-bottom:0"><span class="tag verif">À VÉRIFIER</span> À noter : c'est une authentification par des chercheurs, pas une note officielle de PSA ou CGC. Cette même méthode avait révélé en 2025 que beaucoup de prototypes vendus aux enchères avaient en réalité été imprimés en 2024.</p>
+      </div>
+      <p style="font-size:12.5px;color:#A79BC7">Le set Règne Delta dans son ensemble est stable (médiane −3 % sur les cartes à plus de 10 $). Les hausses ci-dessus sont des exceptions, pas une tendance.</p>
+
+      <div class="sources">
+        <div class="src-title">Sources</div>
+        <table><tr><th>#</th><th>Source</th><th>Données utilisées</th><th>Date</th></tr><tr><td>1</td><td><a href="https://icv2.com/articles/news/view/63927/the-pokemon-company-announced-mega-evolution-flowing-fists" target="_blank" rel="noopener">ICv2 — Flowing Fists annoncé</a></td><td>Date 06/02/2027</td><td>19/11/2026</td></tr><tr><td>2</td><td><a href="https://www.pokeguardian.com/3456480_pokemon-tcg-mega-evolution-flowing-fists-revealed" target="_blank" rel="noopener">PokéGuardian — Flowing Fists</a></td><td>110+ cartes, 6 SIR, prix ETB</td><td>19/11/2026</td></tr><tr><td>3</td><td><a href="https://pokebeach.com/forums/posts/3105550/" target="_blank" rel="noopener">PokéBeach (forum) — Flowing Fists</a></td><td>Sorties le samedi, avant-premières 23-31/01</td><td>19/11/2026</td></tr><tr><td>4</td><td><a href="https://www.pokebeach.com/2026/11/magma-heartbeat-lightning-impact-and-aurora-ripples-to-launch-pokemon-ex%E2%98%85-series-in-may-2027" target="_blank" rel="noopener">PokéBeach — série ex★</a></td><td>3 sets le 21/05/2027, Battle Start Decks</td><td>≈18/11/2026</td></tr><tr><td>5</td><td><a href="https://www.pokebeach.com/2026/11/gold-silver-tcg-products-to-release-alongside-pokemon-ex%E2%98%85-series" target="_blank" rel="noopener">PokéBeach — produits Or & Argent</a></td><td>Accessoires Johto</td><td>18/11/2026</td></tr><tr><td>6</td><td><a href="https://blog.cardzia.fr/happy-meal-pokemon/" target="_blank" rel="noopener">Cardzia — Happy Meal Pokémon</a></td><td>Pas de date McDo France au 22/11</td><td>22/11/2026</td></tr><tr><td>7</td><td><a href="https://www.collexstash.com/fr/news/happy-meal-jouet-du-moment" target="_blank" rel="noopener">Collexstash — jouet Happy Meal du moment</a></td><td>Fin BT21 le 23/11 (selon relais)</td><td>22/11/2026</td></tr><tr><td>8</td><td><a href="https://pokecartes.fr/cartes-pokemon-mcdo-2026-happy-meal/" target="_blank" rel="noopener">Pokécartes — cartes McDo 2026</a></td><td>15 cartes, 7 brillantes, code M26</td><td>≈18/11/2026</td></tr><tr><td>9</td><td><a href="https://www.pokemon-zone.com/schedule/" target="_blank" rel="noopener">Pokémon Zone — planning Pocket</a></td><td>Promo Pack C Vol. 1, 18/11 → 09/12</td><td>nov. 2026</td></tr><tr><td>10</td><td><a href="https://nerdsnack.com/?p=14057" target="_blank" rel="noopener">NerdSnack — rapport de prix novembre</a></td><td>Raikou-ex, Aarune, Kecleon, ETB 30 ans</td><td>17/11/2026</td></tr><tr><td>11</td><td><a href="https://pokemonblog.com/2026/11/22/masahiro-taoka-vinicius-fernandez-win-top-honors-at-2027-pokemon-laic/" target="_blank" rel="noopener">Pokémon Blog — LAIC 2027</a></td><td>Champions, 3 185 joueurs TCG</td><td>22/11/2026</td></tr><tr><td>12</td><td><a href="https://www.gamerfocus.co/e-sports/resultados-campeonato-internacional-pokemon-de-latinoamerica-laic-2027-todos-los-campeones-del-tercer-dia/" target="_blank" rel="noopener">GamerFocus — LAIC 2027</a></td><td>Bilan 15-1-2, finaliste</td><td>22/11/2026</td></tr><tr><td>13</td><td><a href="https://atomix.vg/los-ganadores-del-campeonato-internacional-pokemon-de-latinoamerica-2027" target="_blank" rel="noopener">Atomix — LAIC 2027</a></td><td>Gain 25 000 $</td><td>22/11/2026</td></tr><tr><td>14</td><td><a href="https://samuraiswordtokyo.com/blogs/news/flowing-fists-leaks-cards-reported-early-mega-lucario-z-ex-blastoise" target="_blank" rel="noopener">Samurai Sword Tokyo — fuite Flowing Fists</a></td><td>Cartes vues le 17-18/11</td><td>18/11/2026</td></tr><tr><td>15</td><td><a href="https://universtcg.fr/sortie-pokemon-vendredi-27-novembre-2026/" target="_blank" rel="noopener">UniversTCG — sorties du 27 novembre</a></td><td>UPC Mentali, Mewtwo, prix, Fnac</td><td>23/11/2026</td></tr><tr><td>16</td><td><a href="https://www.micromania.fr/vente-reservee-rtni2aaese670f3c.html" target="_blank" rel="noopener">Micromania — vente réservée</a></td><td>Clients Premium/Ultimate</td><td>nov. 2026</td></tr><tr><td>17</td><td>Instagram @micromania_zing</td><td>Vente privée bundle + mini-tins, tirage au sort</td><td>≈20/11/2026</td></tr><tr><td>18</td><td><a href="https://www.elitefourum.com/t/artists-refusing-signatures/41734?page=16" target="_blank" rel="noopener">Elite Fourum — refus de dédicaces</a></td><td>Annonce de Sumiyoshi Kizuki</td><td>≈20/11/2026</td></tr><tr><td>19</td><td><a href="https://www.si.com/collectibles/what-2026-ebay-search-data-shows-about-sports-and-pokemon-card-collecting-trends" target="_blank" rel="noopener">SI — bilan eBay 2026</a></td><td>Pokémon en tête des recherches</td><td>nov. 2026</td></tr><tr><td>20</td><td><a href="https://www.elitefourum.com/t/the-earliest-known-pokemon-card-prototypes-1995-nidorino/65503" target="_blank" rel="noopener">Elite Fourum — prototypes Nidorino 1995</a></td><td>Datation septembre 1995</td><td>≈16/11/2026</td></tr><tr><td>21</td><td><a href="https://pokemonaaah.net/research/prototype/inauthentic/" target="_blank" rel="noopener">PokémonAaah — prototypes non authentiques</a></td><td>Méthode des points jaunes</td><td>2026</td></tr><tr><td>22</td><td><a href="https://www.pikawiz.com/guides/pokemon-tcg-delta-reign-retailer-promos" target="_blank" rel="noopener">Pikawiz — promos Règne Delta</a></td><td>Groudon UK / zone euro</td><td>12/11/2026</td></tr><tr><td>23</td><td><a href="https://www.dexerto.com/pokemon/2024-pokemon-world-champion-among-three-banned-from-worlds-over-pokemon-center-line-dispute-3403608/" target="_blank" rel="noopener">Dexerto — affaire Ceribelli</a></td><td>Champion VGC 2024, Mondiaux 2026</td><td>28/08/2026</td></tr><tr><td>24</td><td>Information transmise par la communauté KRXO (capture)</td><td>Non retrouvée en ligne</td><td>nov. 2026</td></tr></table>
+        <div class="disclaimer">Prix indicatifs relevés à la date de consultation — ils peuvent fluctuer. Vérifiez sur la plateforme source avant toute décision d'achat ou de vente.<br>Les informations juridiques et fiscales sont données à titre indicatif et ne constituent pas un conseil professionnel.<br>Article produit pour la communauté KRXO — Discord TCG francophone.</div>
+      </div>
+      <div class="page-footer">
+        <div class="logo-block">
+          <img class="logo-circle" src="krxo-logo.png" alt="KRXO">
+          <div class="logo-text"><div class="brand">KRXO</div><div class="sub">Discord TCG francophone</div></div>
+        </div>
+        <div class="page-counter">Page 2/9 · Semaine S47 · Novembre 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE 3 ============ -->
+  <section class="page" style="--accent:#C98A00;--glow:rgba(201,138,0,0.4);">
+    <div class="watermark">KRXO</div>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="page-meta">Page 3/9 · Semaine S47 · 16 → 22 novembre 2026</div>
+        <h2><span class="icon">⚫</span>Yu-Gi-Oh!</h2>
+      </div>
+      <p class="lead">Semaine calme côté TCG occidental : aucune sortie ni annonce majeure. L'actualité se passe au Japon.</p>
+
+      <h3>TCG (Europe / Amérique)</h3>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> Pas de nouveau produit cette semaine. <em>Magnificent Maestros</em> (Les Maîtres Fantastiques) est sorti le 12 novembre en Europe, et nous l'avons traité la semaine dernière.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> Prochain rendez-vous : <strong>Glorious Victors</strong>, booster de 60 cartes avec trois nouveaux thèmes, le <strong>4 décembre</strong>.</li>
+      </ul>
+
+      <h3>OCG (Japon)</h3>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>YCSJ Tokyo</strong> le dimanche 22 novembre à Tokyo Big Sight, annoncé pour plus de 5 000 duellistes. Résultats non publiés à l'heure de notre bouclage.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> Le <strong>Revolution Booster Cubic / Marincess / Ghostrick</strong> sort le 21 novembre, avec des tournois « Yu-Gi-Oh! Day » en boutique du 21 au 23 novembre (20 protège-cartes argentés pour chaque participant).</li>
+        <li><span class="tag conf">CONFIRMÉ</span> Nouvelles révélations de cartes autour des thèmes <strong>Magistus</strong>, « Spider » et « Cyber » (20 novembre).</li>
+        <li><span class="tag est">ESTIMÉ</span> Le 4e booster principal de l'année fiscale, <em>PRIDE AND SOUL</em>, est listé pour le <strong>23 janvier 2027</strong> au Japon (30 boosters de 5 cartes par boîte, selon les relais).</li>
+      </ul>
+
+      <h3>Numérique</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> Duel Links a publié sa liste des cartes interdites et limitées de novembre, avec des changements de compétences, le 20 novembre.</p>
+
+      <h3>Prix des cartes notables</h3>
+      <table class="price-table"><tr><th>Extension / Set</th><th>Carte</th><th>Prix actuel</th><th>Variation</th><th>Fiabilité</th><th>Source</th></tr><tr><td>Magnificent Maestros</td><td>Grand Master Rares</td><td><span class="nd">[N/D]</span></td><td><span class="nd">[N/D]</span></td><td>—</td><td>Aucun relevé fiable trouvé</td></tr></table>
+
+      <div class="sources">
+        <div class="src-title">Sources</div>
+        <table><tr><th>#</th><th>Source</th><th>Données utilisées</th><th>Date</th></tr><tr><td>1</td><td><a href="https://icv2.com/print/article/63153" target="_blank" rel="noopener">ICv2 — Glorious Victors</a></td><td>Sortie 04/12/2026</td><td>2026</td></tr><tr><td>2</td><td><a href="https://www.yugioh-card.com/japan/event/ycsj/shop_duel/ranking_duel.php" target="_blank" rel="noopener">Konami Japon — YCSJ</a></td><td>22/11/2026, 5 000+ duellistes</td><td>2026</td></tr><tr><td>3</td><td><a href="https://ygorganization.com/new-yu-gi-oh-day-prizes-ocg" target="_blank" rel="noopener">YGOrganization — Yu-Gi-Oh! Day</a></td><td>RV02 21/11, événements 21-23/11</td><td>03/11/2026</td></tr><tr><td>4</td><td><a href="https://ygorganization.com/category/news" target="_blank" rel="noopener">YGOrganization — fil d'actu</a></td><td>Magistus, Spider, Cyber, banlist Duel Links</td><td>20-22/11/2026</td></tr><tr><td>5</td><td><a href="https://samuraiswordtokyo.com/blogs/news/yugioh-pride-and-soul-paso-japanese-booster-guide" target="_blank" rel="noopener">Samurai Sword Tokyo — PRIDE AND SOUL</a></td><td>Sortie JP 23/01/2027 (relayée)</td><td>18/11/2026</td></tr></table>
+        <div class="disclaimer">Prix indicatifs relevés à la date de consultation — ils peuvent fluctuer. Vérifiez sur la plateforme source avant toute décision d'achat ou de vente.<br>Les informations juridiques et fiscales sont données à titre indicatif et ne constituent pas un conseil professionnel.<br>Article produit pour la communauté KRXO — Discord TCG francophone.</div>
+      </div>
+      <div class="page-footer">
+        <div class="logo-block">
+          <img class="logo-circle" src="krxo-logo.png" alt="KRXO">
+          <div class="logo-text"><div class="brand">KRXO</div><div class="sub">Discord TCG francophone</div></div>
+        </div>
+        <div class="page-counter">Page 3/9 · Semaine S47 · Novembre 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE 4 ============ -->
+  <section class="page" style="--accent:#6D4AC7;--glow:rgba(109,74,199,0.45);">
+    <div class="watermark">KRXO</div>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="page-meta">Page 4/9 · Semaine S47 · 16 → 22 novembre 2026</div>
+        <h2><span class="icon">🔵</span>One Piece TCG</h2>
+      </div>
+      <p class="lead">Grosse semaine : sortie d'OP-18 (voir page 1) et <strong>nouvelle banlist</strong> qui vise directement les decks dominants.</p>
+
+      <h3>Banlist du 17 novembre, en vigueur le 27</h3>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Jewelry Bonney (EB05-001)</strong> reçoit deux nouvelles « paires interdites » : elle ne peut plus être jouée dans le même deck que le <strong>Leader Monkey.D.Luffy (OP13-001)</strong>, ni avec le <strong>Leader Trafalgar Law (OP01-002)</strong>. Les versions parallèles sont incluses.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> Selon Bandai, ces combinaisons donnaient « un tel avantage à certains moments » qu'elles menaient directement à la victoire.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> Application le <strong>27 novembre 2026</strong>. Jusque-là, l'ancienne liste reste valable. Aucune carte n'est restreinte pour l'instant.</li>
+      </ul>
+      <p><span class="tag conf">CONFIRMÉ</span> <span class="accent-v">Suivi :</span> la semaine dernière, nous savions seulement qu'une annonce arrivait. Le contenu est maintenant connu.</p>
+      <p>D'après notre analyse, c'est un coup ciblé sur Luffy rouge/vert OP13, qui occupait 41 des 64 places de top cut que nous avions relevées la semaine dernière, plutôt qu'un bannissement sec. Bonney reste jouable ailleurs.</p>
+
+      <h3>Starter Decks ST-37 &amp; ST-38 : les cartes sont révélées</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> Les listes des deux decks de décembre sont connues. <strong>ST-37</strong> (rouge/bleu, Alabasta) est mené par un Leader Monkey.D.Luffy (ST37-001) ; <strong>ST-38</strong> (bleu/noir) est consacré à Baroque Works, avec Mr. 0 (Crocodile). Sortie japonaise le 19 décembre à 1 320 ¥.</p>
+
+      <h3>Côté communauté</h3>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Avant-premières :</strong> les cartes d'OP-18 étaient jouables dès l'avant-première dans les boutiques qui l'ont organisée, avant la légalité générale du 27 novembre.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Défi « Supernova » de Kwity :</strong> le samedi 21 novembre, de 9h à 21h, le créateur s'est donné 12 heures pour faire passer sa prime de 0 à 1 milliard de berries en ranked sur le simulateur One Piece, en OP-18, en direct sur Twitch (KwiTy_) et YouTube (KwiTyTCG). Nous n'avons pas trouvé le résultat final.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Labo Cup #2 :</strong> le Labo TCG organise un tournoi One Piece en ligne le dimanche 29 novembre à 20h, 32 places, inscriptions sur lelabo-tcg.com.</li>
+      </ul>
+
+      <h3>OP-18 : les 6 Leaders</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> Karoo (OP18-001), <strong>Franky</strong> (OP18-021, premier Leader du personnage), Monkey.D.Luffy (OP18-022), Ms. All Sunday (OP18-041), <strong>Saint Gunko</strong> (OP18-060) et Spandam (OP18-079).</p>
+
+      <h3>Prix des cartes notables</h3>
+      <table class="price-table"><tr><th>Extension / Set</th><th>Carte</th><th>Prix actuel</th><th>Variation</th><th>Fiabilité</th><th>Source</th></tr><tr><td>OP-18 (EN)</td><td>Nico Robin — Manga</td><td>1 278,14 $</td><td>Nouvelle</td><td>Confirmé</td><td>NerdSnack / TCGplayer</td></tr><tr><td>OP-18 (EN)</td><td>Saint Gunko — Super Leader AA (#060)</td><td>926,61 $</td><td>Nouvelle</td><td>Confirmé</td><td>NerdSnack / TCGplayer</td></tr><tr><td>OP-18 (EN)</td><td>Franky — Alt Art</td><td>44,49 $</td><td><span class="down">−78 %</span> (vs 14/11)</td><td>Confirmé</td><td>NerdSnack / TCGplayer</td></tr><tr><td>OP-18 (JP)</td><td>Saint Gunko — SR 4e anniv. (#065)</td><td>598 000 ¥ (≈3 430 €)</td><td>Nouvelle</td><td>Confirmé</td><td>Fuji Card Shop / Cardrush</td></tr><tr><td>OP-18 (JP)</td><td>Saint Shamrock — Amano dorée (SEC #119)</td><td>108 000 ¥ (≈619 €)</td><td>Nouvelle</td><td>Confirmé</td><td>Fuji Card Shop / Cardrush</td></tr><tr><td>OP-18 (JP)</td><td>Loki — Amano dorée (SEC OP17-119)</td><td>49 800 ¥ (≈286 €)</td><td>Nouvelle</td><td>Confirmé</td><td>Fuji Card Shop / Cardrush</td></tr><tr><td>EB-05</td><td>Nami — Gold Stamped (#055)</td><td>1 510,36 $</td><td><span class="down">−3 %</span></td><td>Confirmé</td><td>NerdSnack / TCGplayer</td></tr><tr><td>OP-18</td><td>Display (EN)</td><td>188,54 $</td><td><span class="down">−14 %</span></td><td>Confirmé</td><td>NerdSnack / TCGplayer</td></tr><tr><td>OP-18 (FR)</td><td>Prix Cardmarket €</td><td><span class="nd">[N/D]</span></td><td><span class="nd">[N/D]</span></td><td>—</td><td>Fiches trop récentes</td></tr></table>
+      <p style="font-size:12.5px;color:#A79BC7">Prix japonais : prix affichés par une boutique (Cardrush), pas des ventes conclues. Conversions en euros aux taux BCE du 20/11.</p>
+
+      <div class="sources">
+        <div class="src-title">Sources</div>
+        <table><tr><th>#</th><th>Source</th><th>Données utilisées</th><th>Date</th></tr><tr><td>1</td><td><a href="https://onepiece.gg/banned-restricted-cards-effective-from-november-27-2026" target="_blank" rel="noopener">Bandai via OnePiece.gg — banlist 27/11</a></td><td>Annonce officielle du 17/11</td><td>17/11/2026</td></tr><tr><td>2</td><td><a href="https://onepiece.gg/banned-and-restricted-cards/" target="_blank" rel="noopener">OnePiece.gg — liste des cartes bannies</a></td><td>Paires Bonney, motif, aucune restreinte</td><td>nov. 2026</td></tr><tr><td>3</td><td><a href="https://x.com/ONEPIECE_tcg_EN/status/2121558811538342060" target="_blank" rel="noopener">X @ONEPIECE_tcg_EN</a></td><td>Annonce de l'annonce, application le 27/11</td><td>≈14/11/2026</td></tr><tr><td>4</td><td><a href="https://lorenzone.fr/blogs/news/one-piece-op18-la-domination-de-dieu-date-sortie-cartes" target="_blank" rel="noopener">LorenZone — OP-18</a></td><td>Liste des 6 Leaders</td><td>14/11/2026</td></tr><tr><td>5</td><td><a href="https://nerdsnack.com/?p=14098" target="_blank" rel="noopener">NerdSnack — tracker One Piece</a></td><td>Prix EN OP-18 et EB-05</td><td>22/11/2026</td></tr><tr><td>6</td><td><a href="https://www.fujicardshop.com/top-10-most-expensive-cards-from-op-18-the-dominance-of-god/" target="_blank" rel="noopener">Fuji Card Shop — top 10 OP-18 JP</a></td><td>Prix JP Cardrush</td><td>21/11/2026</td></tr><tr><td>7</td><td><a href="https://spellmana.com/starter-37-38-cards-one-piece-card-game/" target="_blank" rel="noopener">Spellmana — cartes ST-37/38</a></td><td>Leaders et cartes</td><td>nov. 2026</td></tr><tr><td>8</td><td><a href="https://samuraiswordtokyo.com/zh-hans/blogs/news/one-piece-st37-vs-st38-japanese-starter-deck-guide" target="_blank" rel="noopener">Samurai Sword Tokyo — ST-37 vs ST-38</a></td><td>Sortie JP 19/12, 1 320 ¥</td><td>oct. 2026</td></tr><tr><td>9</td><td>Instagram @kwity_tcg</td><td>Défi Supernova du 21/11</td><td>≈18/11/2026</td></tr><tr><td>10</td><td>Instagram @dr.totochopper.tcg (Le Labo TCG)</td><td>Labo Cup #2</td><td>≈17/11/2026</td></tr></table>
+        <div class="disclaimer">Prix indicatifs relevés à la date de consultation — ils peuvent fluctuer. Vérifiez sur la plateforme source avant toute décision d'achat ou de vente.<br>Les informations juridiques et fiscales sont données à titre indicatif et ne constituent pas un conseil professionnel.<br>Article produit pour la communauté KRXO — Discord TCG francophone.</div>
+      </div>
+      <div class="page-footer">
+        <div class="logo-block">
+          <img class="logo-circle" src="krxo-logo.png" alt="KRXO">
+          <div class="logo-text"><div class="brand">KRXO</div><div class="sub">Discord TCG francophone</div></div>
+        </div>
+        <div class="page-counter">Page 4/9 · Semaine S47 · Novembre 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE 5 ============ -->
+  <section class="page" style="--accent:#9B7FE0;--glow:rgba(155,127,224,0.4);">
+    <div class="watermark">KRXO</div>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="page-meta">Page 5/9 · Semaine S47 · 16 → 22 novembre 2026</div>
+        <h2><span class="icon">🟣</span>Magic: The Gathering</h2>
+      </div>
+      <p class="lead">Star Trek s'effondre en prix, Nauctis change la façon d'acheter Magic en 2027, et le Secret Lair Dune passe de la rumeur à l'officiel.</p>
+
+      <h3>Rattrapage : le champion du monde est autrichien</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> La semaine dernière, nous bouclions avant la finale. <strong>Stefan Schütz</strong> (Autriche) a remporté le <strong>World Championship 32</strong> le 15 novembre à Atlanta en battant <strong>Eduardo Sajgalik</strong> (Canada) <strong>3-0</strong>. Il jouait <strong>Izzet Mission</strong>, un deck bleu-rouge construit autour d'un enchantement peu commun de Star Trek qui fait piocher quand on lance des sorts non-créature bon marché. Il empoche 100 000 $.</p>
+
+      <h3>Rattrapage : le nouveau programme des juges</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> Présenté le 14 novembre à la MagicCon Atlanta par Samantha Harr, la responsable des juges chez Wizards. Wizards reprend la main sur la formation des juges avec un programme mondial :</p>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> Fini les niveaux : place à <strong>10 badges</strong> thématiques. L'examen de juge de base est obligatoire avant les autres.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Aucune cotisation</strong>, supports d'étude publics, examens 100 % numériques dans l'application Companion.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> Lancement prévu <strong>fin du printemps 2027</strong>. Le programme a une mascotte, un leotau nommé Emjay.</li>
+      </ul>
+
+      <h3>1,4 million de dollars pour un Chocobo</h3>
+      <p><span class="tag est">ESTIMÉ</span> Un <strong>Golden Traveling Chocobo</strong> numéroté (n°47 sur 77 exemplaires), issu des Collector Boosters de Final Fantasy, se serait vendu <strong>1,4 million de dollars</strong> (relayé le 17 novembre). Les sites spécialisés parlent d'une vente confirmée, mais une partie de la communauté reste sceptique vu le saut par rapport aux ventes précédentes : un autre exemplaire s'était vendu 40 000 $ en 2025.</p>
+
+      <h3>Nauctis : la fin des Play Boosters</h3>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> Détails du produit révélés le 16 novembre pour une sortie le <strong>5 février 2027</strong>. Les <strong>Play Boosters disparaissent</strong> : retour à des boosters classiques de 14 cartes (5,49 $), vendus par boîtes de 30.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> Les Collector Boosters passent de 15 à <strong>12 cartes</strong> (26,99 $ le booster). Les <strong>« God Packs »</strong> reviennent, sans détail pour l'instant.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> Chaque display inclut un box topper « Sunken Treasures ». On y trouve une réimpression de <strong>Crucible of Worlds</strong>. Tête d'affiche : <strong>Abyssal Lotus</strong>.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> Bundle à 57,99 $, Secret Lair Bundle à 89,99 $, et 4 decks Commander.</li>
+      </ul>
+
+      <h3>Secret Lair Dune : c'est officiel</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> <span class="accent-v">Suivi :</span> classé en rumeur la semaine dernière, le <strong>Superdrop « My Arrakis »</strong> est confirmé (19/11). Trois drops : <em>Balance of Power</em> (8 personnages), <em>Deserts of Arrakis</em> (Shai-Hulud) et <em>Spice</em> (Darksteel Forge en « Pain Box »). Précommandes le <strong>30 novembre</strong> à 39,99 $ / 49,99 $ (foil) / 59,99 $ (Halo Foil).</p>
+      <p><span class="tag conf">CONFIRMÉ</span> <span class="accent-v">Précision :</span> c'est un <strong>Secret Lair</strong> (3 mini-drops), pas une extension complète.</p>
+
+      <div class="box calm">
+        <h4>Déjà traité ou non retenu</h4>
+        <ul class="clean">
+          <li>Hall of Fame 2026 (Javier Dominguez, Ken Yukuhiro, Jean-Emmanuel Depraz) et nouveaux romans Magic : annoncés avant cette semaine, traités dans notre édition S46.</li>
+
+          <li>Offres d'emploi chez Wizards : des postes Magic sont bien publiés (Arena, jeu organisé), mais c'est du recrutement courant, pas une annonce.</li>
+          <li>Noms Entei / Raikou / Suicune : il s'agit des extensions Pokémon ex★ (page 2), pas de Magic, et ce sont des noms de sets, pas d'ETB.</li>
+        </ul>
+      </div>
+
+      <h3>Star Trek : le marché tombe de haut</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> Sur les cartes qui valaient au moins 10 $, la médiane perd <strong>−49 %</strong> entre le 3 et le 16 novembre. Les foils les plus chères en précommande s'écroulent, pendant que quelques cartes jouées en tournoi (Deep Space 9, Kirk) montent. Des analystes parlent du set le moins populaire de 2026, avec des displays vendus sous le prix éditeur.</p>
+
+      <h3>Prix des cartes notables (TCGplayer, 3 → 16 novembre)</h3>
+      <table class="price-table"><tr><th>Extension / Set</th><th>Carte</th><th>Prix actuel</th><th>Variation</th><th>Fiabilité</th><th>Source</th></tr><tr><td>Star Trek</td><td>Deep Space 9 (Extended Art)</td><td>38,17 $</td><td><span class="up">+237 %</span></td><td>Estimé (calcul KRXO)</td><td>NerdSnack</td></tr><tr><td>Star Trek</td><td>Jadzia Dax (borderless foil)</td><td>23,79 $</td><td><span class="up">+199 %</span></td><td>Confirmé</td><td>NerdSnack</td></tr><tr><td>Star Trek</td><td>Captain James T. Kirk</td><td>19,49 $</td><td><span class="up">+106 %</span></td><td>Estimé (calcul KRXO)</td><td>NerdSnack</td></tr><tr><td>Star Trek</td><td>Mr. Spock (borderless foil)</td><td>24,26 $</td><td><span class="down">−93 %</span></td><td>Confirmé</td><td>NerdSnack</td></tr><tr><td>Star Trek</td><td>U.S.S. Enterprise-D (EA foil)</td><td>4,47 $</td><td><span class="down">−96 %</span></td><td>Confirmé</td><td>NerdSnack</td></tr><tr><td>Star Trek</td><td>Collector Booster Display</td><td>405 $</td><td><span class="down">−23 %</span></td><td>Confirmé</td><td>NerdSnack</td></tr><tr><td>Star Trek</td><td>Prix Cardmarket €</td><td><span class="nd">[N/D]</span></td><td><span class="nd">[N/D]</span></td><td>—</td><td>Non relevé</td></tr></table>
+
+      <p><span class="tag conf">CONFIRMÉ</span> Prochaine annonce de cartes bannies et restreintes : <strong>30 novembre</strong>.</p>
+
+      <div class="sources">
+        <div class="src-title">Sources</div>
+        <table><tr><th>#</th><th>Source</th><th>Données utilisées</th><th>Date</th></tr><tr><td>1</td><td><a href="https://icv2.com/articles/news/view/63914/2026-magic-the-gathering-world-champion-crowned" target="_blank" rel="noopener">ICv2 — champion du monde 2026</a></td><td>Schütz, Izzet Mission, finale</td><td>18/11/2026</td></tr><tr><td>2</td><td><a href="https://polkastarter.com/blog/magic-world-championship-32-winner" target="_blank" rel="noopener">Polkastarter — Worlds 32</a></td><td>Score 3-0, 100 000 $</td><td>16/11/2026</td></tr><tr><td>3</td><td><a href="https://icv2.com/articles/news/view/63889/wizards-coast-reveals-product-line-deets-magic-the-gathering-nauctis-the-sunken-realm" target="_blank" rel="noopener">ICv2 — Nauctis, produits</a></td><td>Fin des Play Boosters, prix, God Packs</td><td>16/11/2026</td></tr><tr><td>4</td><td><a href="https://icv2.com/articles/news/view/63921/the-sleeper-has-awakened-magic-the-gathering" target="_blank" rel="noopener">ICv2 — Secret Lair Dune</a></td><td>3 drops, prix, précommande 30/11</td><td>19/11/2026</td></tr><tr><td>5</td><td><a href="https://nerdsnack.com/?p=14057" target="_blank" rel="noopener">NerdSnack — rapport de prix novembre</a></td><td>Médiane −49 %, cartes Star Trek</td><td>17/11/2026</td></tr><tr><td>6</td><td><a href="https://mtgrocks.com/poor-play-rates-and-crashing-booster-box-prices-point-to-mtg-star-trek-struggling/" target="_blank" rel="noopener">MTG Rocks — Star Trek en difficulté</a></td><td>Displays sous le prix éditeur</td><td>12/11/2026</td></tr><tr><td>7</td><td><a href="https://magic.wizards.com/en/news/announcements/banned-and-restricted-october-12-2026" target="_blank" rel="noopener">Wizards — B&amp;R du 12 octobre</a></td><td>Prochaine annonce le 30/11</td><td>12/10/2026</td></tr><tr><td>8</td><td><a href="https://mtgrocks.com/?p=206445" target="_blank" rel="noopener">MTG Rocks — Golden Chocobo 1,4 M$</a></td><td>Vente et scepticisme</td><td>17/11/2026</td></tr><tr><td>9</td><td><a href="https://draftsim.com/mtg-traveling-chocobo-sale/" target="_blank" rel="noopener">Draftsim — Traveling Chocobo</a></td><td>N°47/77</td><td>17/11/2026</td></tr><tr><td>10</td><td><a href="https://www.judgefoundry.org/announcements/the-new-wizards-judge-program/" target="_blank" rel="noopener">Judge Foundry — nouveau programme</a></td><td>Badges, gratuité, lancement 2027</td><td>14/11/2026</td></tr><tr><td>11</td><td><a href="https://mtginsider.com/mtg-judge-program-digital-badges-free-certification/" target="_blank" rel="noopener">MTG Insider — programme des juges</a></td><td>Panel du 14/11, mascotte</td><td>15/11/2026</td></tr></table>
+        <div class="disclaimer">Prix indicatifs relevés à la date de consultation — ils peuvent fluctuer. Vérifiez sur la plateforme source avant toute décision d'achat ou de vente.<br>Les informations juridiques et fiscales sont données à titre indicatif et ne constituent pas un conseil professionnel.<br>Article produit pour la communauté KRXO — Discord TCG francophone.</div>
+      </div>
+      <div class="page-footer">
+        <div class="logo-block">
+          <img class="logo-circle" src="krxo-logo.png" alt="KRXO">
+          <div class="logo-text"><div class="brand">KRXO</div><div class="sub">Discord TCG francophone</div></div>
+        </div>
+        <div class="page-counter">Page 5/9 · Semaine S47 · Novembre 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE 6 ============ -->
+  <section class="page" style="--accent:#E3B23C;--glow:rgba(227,178,60,0.45);">
+    <div class="watermark">KRXO</div>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="page-meta">Page 6/9 · Semaine S47 · 16 → 22 novembre 2026</div>
+        <h2><span class="icon">🏅</span>Gradation &amp; Marché</h2>
+      </div>
+      <p class="lead">PSA continue de vider sa file d'attente, et c'est la seule vraie nouvelle de la semaine côté notation.</p>
+
+      <h3>PSA — Professional Sports Authenticator</h3>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Fait marquant :</strong> backlog à <strong>6,1 millions</strong> de cartes au 17 novembre, son plus bas depuis la suspension des formules bon marché en juin. C'est <strong>700 000 de moins en deux semaines</strong>, malgré l'afflux lié à la réouverture du Value fin octobre.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> Le pic était de 12,4 millions fin juillet : PSA a déjà absorbé environ 51 % de la file. L'objectif avant de rouvrir en grand reste <strong>5 millions</strong>.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> Value à <strong>39,99 $</strong> (90 à 100 jours ouvrés). Le <strong>Value Bulk</strong> (24,99 $ la carte à partir de 50 cartes) est toujours fermé. PSA parle d'une réouverture à étudier « dans un avenir proche », sans date.</li>
+        <li><span class="tag est">ESTIMÉ</span> À ce rythme, les 5 millions pourraient être atteints en décembre, selon Sports Collectors Daily. Ce n'est pas un engagement de PSA.</li>
+      </ul>
+
+      <h3>BGS — Beckett Grading Services</h3>
+      <p><span class="tag verif">À VÉRIFIER</span> Aucune annonce officielle cette semaine. Dernier état connu : Base et Standard de nouveau en pause depuis fin septembre, Express disponible.</p>
+
+      <h3>CGC — Certified Guaranty Company</h3>
+      <p>Aucune annonce officielle cette semaine. Rappel : en octobre, CGC a noté un record de 966 000 cartes, selon GemRate.</p>
+
+      <h3>PCA — Pokemon Card Agency</h3>
+      <p>Aucune annonce officielle cette semaine.</p>
+
+      <h3>HGA &amp; SGC</h3>
+      <p>Aucune annonce officielle cette semaine.</p>
+
+      <h3>Marché &amp; boutiques</h3>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> <span class="accent-v">Rattrapage :</span> à Phoenix (États-Unis), la boutique <strong>Crown Cards and Collectibles</strong> s'est fait voler plus de <strong>70 000 $</strong> de cartes Pokémon dans la nuit du 12 octobre, six semaines après son ouverture, malgré barreaux et caméras. Les propriétaires offrent 10 000 $ de récompense.</li>
+        <li><span class="tag rum">RUMEUR</span> <strong>PSA et le prêt sur carte gradée : un sondage, pas un lancement.</strong> Une capture qui circule depuis le 17 novembre montre un questionnaire envoyé aux membres du PSA Collectors Club, avec parmi les idées testées la possibilité d'emprunter de l'argent en mettant ses cartes en garantie. Le questionnaire précise lui-même qu'il s'agit de « premiers concepts pour mesurer l'intérêt, pas de fonctionnalités en développement ». Méfiance aussi sur la source : la vidéo qui annonce que « PSA va permettre d'emprunter » est co-publiée par une application de prêt. Le prêt sur carte existe déjà ailleurs (Alt depuis 2022, des prêteurs spécialisés aux États-Unis), mais pas chez PSA.</li>
+      </ul>
+
+      <div class="box calm">
+        <h4>Conseil de la semaine</h4>
+        <p style="margin-bottom:0">Si vous comptiez sur le Value Bulk pour une grosse série de cartes, ne bloquez pas vos envois en attendant une date : PSA n'en a donné aucune. Vérifiez le tracker toutes les deux semaines.</p>
+      </div>
+
+      <div class="sources">
+        <div class="src-title">Sources</div>
+        <table><tr><th>#</th><th>Source</th><th>Données utilisées</th><th>Date</th></tr><tr><td>1</td><td><a href="https://www.sportscollectorsdaily.com/psa-backlog-dips-value-bulk-opening-getting-closer/" target="_blank" rel="noopener">Sports Collectors Daily — backlog PSA</a></td><td>6,1 M, −700 000, pic 12,4 M, Value, Value Bulk</td><td>17/11/2026</td></tr><tr><td>2</td><td><a href="https://pregradecards.com/blog/this-week-in-the-hobby-november-21-2026" target="_blank" rel="noopener">PreGradeCards — semaine du hobby</a></td><td>Confirmation 6,1 M</td><td>20/11/2026</td></tr><tr><td>3</td><td><a href="https://heavy.com/sports/cards/beckett-base-standard-grading-paused/" target="_blank" rel="noopener">Heavy — Beckett remet Base/Standard en pause</a></td><td>Dernier état connu BGS</td><td>fin sept. 2026</td></tr><tr><td>4</td><td><a href="https://polkastarter.com/blog/gemrate-october-2026-grading-record" target="_blank" rel="noopener">Polkastarter — GemRate octobre</a></td><td>Record CGC 966 000</td><td>07/11/2026</td></tr><tr><td>5</td><td><a href="https://www.fox10phoenix.com/news/thieves-steal-70000-pokemon-cards-from-phoenix-store-owners-say" target="_blank" rel="noopener">FOX 10 Phoenix — vol Crown Cards</a></td><td>70 000 $, 12/10, récompense</td><td>oct. 2026</td></tr><tr><td>6</td><td><a href="https://www.si.com/collectibles/psa-to-offer-cash-at-grade-reveals" target="_blank" rel="noopener">SI — PSA Offers</a></td><td>Offres de rachat à la note</td><td>2025</td></tr><tr><td>7</td><td>Capture Instagram thecardscience / pledgeapp.ai (transmise)</td><td>Sondage PSA Collectors Club</td><td>≈17/11/2026</td></tr></table>
+        <div class="disclaimer">Prix indicatifs relevés à la date de consultation — ils peuvent fluctuer. Vérifiez sur la plateforme source avant toute décision d'achat ou de vente.<br>Les informations juridiques et fiscales sont données à titre indicatif et ne constituent pas un conseil professionnel.<br>Article produit pour la communauté KRXO — Discord TCG francophone.</div>
+      </div>
+      <div class="page-footer">
+        <div class="logo-block">
+          <img class="logo-circle" src="krxo-logo.png" alt="KRXO">
+          <div class="logo-text"><div class="brand">KRXO</div><div class="sub">Discord TCG francophone</div></div>
+        </div>
+        <div class="page-counter">Page 6/9 · Semaine S47 · Novembre 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE 7 ============ -->
+  <section class="page" style="--accent:#E3B23C;--glow:rgba(227,178,60,0.45);">
+    <div class="watermark">KRXO</div>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="page-meta">Page 7/9 · Semaine S47 · 16 → 22 novembre 2026</div>
+        <h2><span class="icon">💡</span>Innovation &amp; Tech</h2>
+      </div>
+      <p class="lead">Pas de nouvel outil pour les collectionneurs cette semaine, mais une surprise côté jeu vidéo.</p>
+
+      <div class="box calm">
+        <h4>Pourquoi nous ne citons pas les « apps IA » du moment</h4>
+        <p style="margin-bottom:0">Les applications de pré-notation par IA se multiplient sur les stores. Aucune n'a publié cette semaine de données vérifiables sur sa précision face aux notes réelles de PSA, CGC ou BGS. Sans ces chiffres, nous ne les mettons pas en avant.</p>
+      </div>
+
+      <h3>GTA 6 a ses propres cartes à collectionner</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> Selon les premiers guides publiés le 18 novembre, <strong>Grand Theft Auto VI</strong> contient <strong>480 cartes à collectionner réparties en 18 séries</strong>, sur des équipes sportives fictives (Vice City, Liberty City, Los Santos…). Elles se ramassent dans le monde ouvert et se revendent chez les prêteurs sur gages ; compléter 3 séries débloque un trophée. Ce n'est pas un TCG, mais ça montre à quel point la culture de la carte à collectionner s'installe dans le grand public.</p>
+
+      <h3>Côté numérique</h3>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>JCC Pokémon Pocket</strong> : Promo Pack C Vol. 1 du 18 novembre au 9 décembre (détail en page 2).</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>MTG Arena</strong> : week-end de qualification Star Trek Scellé les 21 et 22 novembre, et Arena Direct jusqu'au 22.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Pokémon TCG Live</strong> : Poings Fluides y arrivera le 4 février 2027, deux jours avant le papier.</li>
+      </ul>
+
+      <div class="sources">
+        <div class="src-title">Sources</div>
+        <table><tr><th>#</th><th>Source</th><th>Données utilisées</th><th>Date</th></tr><tr><td>1</td><td><a href="https://www.pokemon-zone.com/schedule/" target="_blank" rel="noopener">Pokémon Zone — planning Pocket</a></td><td>Promo Pack C Vol. 1</td><td>nov. 2026</td></tr><tr><td>2</td><td><a href="https://magic.wizards.com/en/news/mtg-arena/announcements-november-16-2026" target="_blank" rel="noopener">Wizards — MTG Arena, 16 novembre</a></td><td>Arena Direct, qualifications</td><td>16/11/2026</td></tr><tr><td>3</td><td><a href="https://pokebeach.com/forums/posts/3105550/" target="_blank" rel="noopener">PokéBeach (forum) — Flowing Fists</a></td><td>Date TCG Live</td><td>19/11/2026</td></tr><tr><td>4</td><td><a href="https://www.powerpyx.com/?p=372970" target="_blank" rel="noopener">PowerPyx — cartes GTA 6</a></td><td>480 cartes, 18 séries</td><td>18/11/2026</td></tr><tr><td>5</td><td><a href="https://metaforge.app/gta-6/gta-6-collectible-cards-all-sets" target="_blank" rel="noopener">MetaForge — cartes GTA 6</a></td><td>Revente chez les prêteurs sur gages</td><td>19/11/2026</td></tr></table>
+        <div class="disclaimer">Prix indicatifs relevés à la date de consultation — ils peuvent fluctuer. Vérifiez sur la plateforme source avant toute décision d'achat ou de vente.<br>Les informations juridiques et fiscales sont données à titre indicatif et ne constituent pas un conseil professionnel.<br>Article produit pour la communauté KRXO — Discord TCG francophone.</div>
+      </div>
+      <div class="page-footer">
+        <div class="logo-block">
+          <img class="logo-circle" src="krxo-logo.png" alt="KRXO">
+          <div class="logo-text"><div class="brand">KRXO</div><div class="sub">Discord TCG francophone</div></div>
+        </div>
+        <div class="page-counter">Page 7/9 · Semaine S47 · Novembre 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE 8 ============ -->
+  <section class="page" style="--accent:#C98A00;--glow:rgba(201,138,0,0.4);">
+    <div class="watermark">KRXO</div>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="page-meta">Page 8/9 · Semaine S47 · 16 → 22 novembre 2026</div>
+        <h2><span class="icon">⚖️</span>Droit &amp; Fiscalité</h2>
+      </div>
+      <p class="lead">Rien de nouveau qui touche directement les cartes cette semaine. Deux sujets restent à surveiller.</p>
+
+      <h3>France — Budget 2027 au Sénat</h3>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> L'Assemblée nationale a rejeté le projet de loi de finances 2027 le 4 novembre. Le Sénat l'examine en séance publique <strong>depuis le 20 novembre</strong>.</li>
+        <li><span class="tag verif">À VÉRIFIER</span> Nous n'avons trouvé aucun article ni amendement qui vise les objets de collection dans ce texte. Pour rappel, l'an dernier, un amendement voulait doubler la taxe forfaitaire (de 6 % à 12 %) ; il avait été rejeté. Nous surveillons les débats.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Rappel du cadre actuel :</strong> la vente d'un objet de collection est soumise à une taxe forfaitaire de 6 % + 0,5 % de CRDS sur le prix de vente (article 150 VK du CGI), avec une option possible pour le régime des plus-values.</li>
+      </ul>
+
+      <h3>Union européenne — petits colis</h3>
+      <p><span class="tag conf">CONFIRMÉ</span> <span class="accent-v">Rappel, déjà traité :</span> depuis le 1er juillet, un droit de 3 € par article s'applique aux envois de moins de 150 € venant de hors UE, plus des frais de traitement de 2 € par article depuis le 1er novembre. Une carte à 100 € achetée hors UE peut ainsi coûter 5 € de plus avant TVA. Pensez-y pour vos achats au Japon ou aux États-Unis pendant le Black Friday.</p>
+
+      <h3>États-Unis &amp; Japon</h3>
+      <p>Aucune annonce officielle cette semaine.</p>
+
+      <div class="sources">
+        <div class="src-title">Sources</div>
+        <table><tr><th>#</th><th>Source</th><th>Données utilisées</th><th>Date</th></tr><tr><td>1</td><td><a href="https://www.legifiscal.fr/actualites-fiscales/4735-plf-2027-principaux-articles-adoptes-commission-finances-senat.html" target="_blank" rel="noopener">Légifiscal — PLF 2027 au Sénat</a></td><td>Rejet AN le 04/11, séance Sénat le 20/11</td><td>nov. 2026</td></tr><tr><td>2</td><td><a href="https://www.senat.fr/enseance/2025-2026/138/Amdt_I-208.html" target="_blank" rel="noopener">Sénat — amendement I-208 (PLF 2026)</a></td><td>Taxe 6 % + 0,5 % CRDS, projet de doublement rejeté</td><td>27/11/2025</td></tr><tr><td>3</td><td><a href="https://pregradecards.com/blog/international-card-grading-customs-vat-landed-cost-2026" target="_blank" rel="noopener">PreGradeCards — douane et TVA 2026</a></td><td>3 € par article, 2 € de frais depuis le 01/11</td><td>nov. 2026</td></tr></table>
+        <div class="disclaimer">Prix indicatifs relevés à la date de consultation — ils peuvent fluctuer. Vérifiez sur la plateforme source avant toute décision d'achat ou de vente.<br>Les informations juridiques et fiscales sont données à titre indicatif et ne constituent pas un conseil professionnel.<br>Article produit pour la communauté KRXO — Discord TCG francophone.</div>
+      </div>
+      <div class="page-footer">
+        <div class="logo-block">
+          <img class="logo-circle" src="krxo-logo.png" alt="KRXO">
+          <div class="logo-text"><div class="brand">KRXO</div><div class="sub">Discord TCG francophone</div></div>
+        </div>
+        <div class="page-counter">Page 8/9 · Semaine S47 · Novembre 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGE 9 ============ -->
+  <section class="page" style="--accent:#9B7FE0;--glow:rgba(155,127,224,0.4);">
+    <div class="watermark">KRXO</div>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="page-meta">Page 9/9 · Semaine S47 · 16 → 22 novembre 2026</div>
+        <h2><span class="icon">🏛️</span>La Minute Archive</h2>
+      </div>
+      <p class="lead">Le 21 novembre 1999, Pokémon Or et Argent sortaient au Japon. Vingt-sept ans plus tard, alors que le JCC annonce son retour à Johto pour 2027, retour sur la carte qui a rendu cette génération légendaire : le <strong>Lugia de Neo Genesis</strong>.</p>
+
+      <p>Neo Genesis est la première extension du JCC consacrée à la deuxième génération. Elle sort au Japon début 2000, puis en anglais en décembre 2000, avec 111 cartes. Elle apporte de vraies nouveautés : les types <strong>Obscurité</strong> et <strong>Métal</strong>, et les premiers bébés Pokémon. Au milieu de tout ça, une holo devient l'objet de tous les désirs : <strong>Lugia, 9/111</strong>.</p>
+
+      <p>En édition 1, cette carte est réputée très difficile à obtenir en parfait état. Les chiffres le montrent : en 2026, une fiche d'enchère affichait seulement <strong>45 exemplaires PSA 10</strong>. C'est très peu pour l'une des holos les plus recherchées de l'époque.</p>
+
+      <h3>Une cote qui a explosé</h3>
+      <ul class="clean">
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Mai 2021 :</strong> un exemplaire BGS 10 Pristine part à <strong>144 300 $</strong> chez PWCC. À l'époque, c'est un record qui fait la une.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>Mai 2026 :</strong> un BGS 10 Pristine (population de 4) atteint <strong>210 000 $</strong> chez Fanatics Collect.</li>
+        <li><span class="tag conf">CONFIRMÉ</span> <strong>30 août 2026 :</strong> un PSA 10 se vend <strong>360 000 $</strong> après 25 enchères chez Fanatics Collect.</li>
+        <li><span class="tag verif">À VÉRIFIER</span> <strong>24 septembre 2026 :</strong> un PSA 10 serait parti à <strong>654 000 $</strong> sur Alt, après 35 enchères. Nous n'avons qu'une source pour cette vente.</li>
+      </ul>
+
+      <div class="box">
+        <h4>Le lien avec l'actualité</h4>
+        <p style="margin-bottom:0">En mai 2027, le Japon lancera la série ex★ avec Entei, Raikou et Suicune, et des accessoires Or &amp; Argent. Les collectionneurs de Neo vont-ils en profiter ? Une chose est sûre : la nostalgie de Johto n'a jamais autant valu.</p>
+      </div>
+
+      <div class="sources">
+        <div class="src-title">Sources</div>
+        <table><tr><th>#</th><th>Source</th><th>Données utilisées</th><th>Date</th></tr><tr><td>1</td><td><a href="https://kotaku.com/the-top-10-most-valuable-pokemon-cards-in-history-1847225621/9" target="_blank" rel="noopener">Kotaku — Lugia Neo Genesis 144 300 $</a></td><td>Vente BGS 10, mai 2021</td><td>2021</td></tr><tr><td>2</td><td><a href="https://www.fanaticscollect.com/premier/d06cf7ce-47e4-11f1-ace2-0a58a9feac02" target="_blank" rel="noopener">Fanatics Collect — Lugia BGS 10 Pristine</a></td><td>210 000 $, population 4</td><td>22/05/2026</td></tr><tr><td>3</td><td><a href="https://polkastarter.com/blog/es/blogs/most-valuable-neo-genesis-cards" target="_blank" rel="noopener">Polkastarter — cartes Neo Genesis</a></td><td>PSA 10 à 360 000 $, population 45</td><td>20/10/2026</td></tr><tr><td>4</td><td><a href="https://polkastarter.com/blog/most-valuable-lugia-cards" target="_blank" rel="noopener">Polkastarter — cartes Lugia</a></td><td>PSA 10 à 654 000 $ (Alt), 9/111</td><td>05/10/2026</td></tr><tr><td>5</td><td><a href="https://www.cgccards.com/news/article/15116/record-neo-lugia/" target="_blank" rel="noopener">CGC — record Lugia CGC 10</a></td><td>Contexte de rareté</td><td>09/04/2026</td></tr><tr><td>6</td><td><a href="https://www.pokebeach.com/2026/11/magma-heartbeat-lightning-impact-and-aurora-ripples-to-launch-pokemon-ex%E2%98%85-series-in-may-2027" target="_blank" rel="noopener">PokéBeach — série ex★</a></td><td>Entei, Raikou, Suicune en mai 2027</td><td>≈18/11/2026</td></tr></table>
+        <div class="disclaimer">Prix indicatifs relevés à la date de consultation — ils peuvent fluctuer. Vérifiez sur la plateforme source avant toute décision d'achat ou de vente.<br>Les informations juridiques et fiscales sont données à titre indicatif et ne constituent pas un conseil professionnel.<br>Article produit pour la communauté KRXO — Discord TCG francophone.</div>
+      </div>
+      <div class="page-footer">
+        <div class="logo-block">
+          <img class="logo-circle" src="krxo-logo.png" alt="KRXO">
+          <div class="logo-text"><div class="brand">KRXO</div><div class="sub">Discord TCG francophone</div></div>
+        </div>
+        <div class="page-counter">Page 9/9 · Semaine S47 · Novembre 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="copyright">
+    © 2026 KRXO. Tous droits réservés. Tous les autres noms ou logos cités appartiennent à leurs propriétaires respectifs.
+  </div>
+
+</div>
+
+<!-- OBLIGATOIRE : déclarer l'ID de l'édition AVANT de charger le script -->
+<script>const CURRENT_WEEK_ID = "semaine_47_novembre_2026";</script>
+<script src="../archive-nav.js"></script>
+
+</body>
+</html>
