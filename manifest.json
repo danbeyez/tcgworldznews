@@ -5,8 +5,16 @@
     "generator_version": "1.0",
     "schema_version": 1
   },
-  "latest": "semaine_48_novembre_2026",
+  "latest": "semaine_50_decembre_2026",
   "weekly_pulses": [
+    {
+      "id": "semaine_50_decembre_2026",
+      "label": "S50 · Décembre 2026",
+      "date": "2026-12-13",
+      "date_label": "Semaine du 7 au 13 décembre 2026",
+      "file": "archives/semaine_50_decembre_2026.html",
+      "highlight": "Magic: The Gathering et Star Wars signent une collaboration sur plusieurs années : le premier grand set Star Wars sortira en 2027."
+    },
     {
       "id": "semaine_48_novembre_2026",
       "label": "S48 · Novembre 2026",
