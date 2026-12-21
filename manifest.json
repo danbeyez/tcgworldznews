@@ -5,8 +5,16 @@
     "generator_version": "1.0",
     "schema_version": 1
   },
-  "latest": "semaine_50_decembre_2026",
+  "latest": "semaine_51_decembre_2026",
   "weekly_pulses": [
+    {
+      "id": "semaine_51_decembre_2026",
+      "label": "S51 · Décembre 2026",
+      "date": "2026-12-20",
+      "date_label": "Semaine du 14 au 20 décembre 2026",
+      "file": "archives/semaine_51_decembre_2026.html",
+      "highlight": "PSA gèle ses quatre niveaux de gradation les moins chers face à un arriéré de près de 10 millions de cartes."
+    },
     {
       "id": "semaine_50_decembre_2026",
       "label": "S50 · Décembre 2026",
