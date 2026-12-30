@@ -5,8 +5,16 @@
     "generator_version": "1.0",
     "schema_version": 1
   },
-  "latest": "semaine_51_decembre_2026",
+  "latest": "semaine_52_decembre_2026",
   "weekly_pulses": [
+    {
+      "id": "semaine_52_decembre_2026",
+      "label": "S52 · Décembre 2026",
+      "date": "2026-12-27",
+      "date_label": "Semaine du 21 au 27 décembre 2026",
+      "file": "archives/semaine_52_decembre_2026.html",
+      "highlight": "PSA a gradé 28,46 millions de cartes en un an"
+    },
     {
       "id": "semaine_51_decembre_2026",
       "label": "S51 · Décembre 2026",
